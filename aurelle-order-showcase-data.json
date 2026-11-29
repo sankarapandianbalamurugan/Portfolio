@@ -2,9 +2,9 @@
   {
     "src": "order-overview.png",
     "title": "Order overview & tracking",
-    "problem": "One order can contain several products, while tracking and fulfilment details live at different levels.",
-    "decision": "Keep the order tracking timeline visible above the product and summary panels.",
-    "benefit": "Gives order operations a clear starting point before acting on a particular item.",
+    "problem": "An order can contain several items with different fulfilment needs.",
+    "decision": "Show the order timeline above separate product records and totals.",
+    "benefit": "Admins can check the overall status before taking an item-level action.",
     "hotspots": [
       [
         38,
@@ -29,9 +29,9 @@
   {
     "src": "item-cancellation.png",
     "title": "Cancel selected item",
-    "problem": "A whole-order cancellation can affect products a customer still wants.",
-    "decision": "Put the cancellation action and a reason field on the chosen product, with a final confirmation.",
-    "benefit": "Supports more precise cancellations without unnecessarily affecting other items.",
+    "problem": "Cancelling one item should not cancel products the customer still wants.",
+    "decision": "Identify the selected product, capture a reason and require confirmation.",
+    "benefit": "The cancellation applies to the intended item.",
     "hotspots": [
       [
         50,
@@ -56,9 +56,9 @@
   {
     "src": "replacement-delivered.png",
     "title": "Replacement fulfilment",
-    "problem": "The original return and the replacement shipment are different stages of an exchange.",
-    "decision": "Show the replacement product with a dedicated fulfilment timeline and related tracking data.",
-    "benefit": "Makes the replacement stage visible without confusing it with the initial purchase.",
+    "problem": "A replacement shipment follows a different journey from the original order.",
+    "decision": "Show replacement details with their own fulfilment timeline and tracking information.",
+    "benefit": "Admins can distinguish exchange progress from original delivery.",
     "hotspots": [
       [
         53,
@@ -83,9 +83,9 @@
   {
     "src": "payment-refund.png",
     "title": "Payment & refund history",
-    "problem": "Refund status can be hard to interpret when payment details are disconnected from order history.",
-    "decision": "Use a dedicated payment and refund view inside Order Details with relevant transaction details.",
-    "benefit": "Keeps refund actions and completed records reviewable in their order context.",
+    "problem": "Payment and refund records can become disconnected from the affected item.",
+    "decision": "Keep payment information, refund status and transaction history in Order Details.",
+    "benefit": "Admins can review refunds in the context of the original order.",
     "hotspots": [
       [
         50,
@@ -110,9 +110,9 @@
   {
     "src": "initiate-refund.png",
     "title": "Initiate a refund",
-    "problem": "A refund must be associated with the correct cancelled product and amount.",
-    "decision": "Review item and refund details in a focused confirmation dialog before initiating the action.",
-    "benefit": "Encourages verification of the intended refund before submission.",
+    "problem": "A refund could be initiated for the wrong product or amount.",
+    "decision": "Show the selected item and amount in a confirmation dialog.",
+    "benefit": "Admins can verify the refund before initiating it.",
     "hotspots": [
       [
         48,
@@ -137,9 +137,9 @@
   {
     "src": "manual-cod-refund.png",
     "title": "Record manual COD refund",
-    "problem": "Cash-on-delivery refunds cannot rely on the same automated payment reversal path.",
-    "decision": "Capture UPI or bank-transfer details, a transaction reference and the refund date when recording a manual refund.",
-    "benefit": "Leaves a traceable payment record for an otherwise manual process.",
+    "problem": "COD refunds require recording an external payment rather than reversing an online charge.",
+    "decision": "Record the payment method, transfer reference and refund date.",
+    "benefit": "The manual refund has a traceable payment record.",
     "hotspots": [
       [
         44,
@@ -164,9 +164,9 @@
   {
     "src": "order-delay.png",
     "title": "Order delay exception",
-    "problem": "A delayed order needs an explicit explanation so fulfilment status is not ambiguous.",
-    "decision": "Use a focused order-delay dialog to record a reason and optional description.",
-    "benefit": "Makes order-level exceptions easier to interpret and communicate.",
+    "problem": "A delay status alone does not explain the exception.",
+    "decision": "Require a delay reason, with an optional description.",
+    "benefit": "Admins can see why fulfilment was delayed.",
     "hotspots": [
       [
         50,

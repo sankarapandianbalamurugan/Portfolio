@@ -67,3 +67,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 90px; }
  .wz-case .wz-section,.st-case .st-section,.ds-page .ds-section { padding-top:58px; padding-bottom:58px; }
  .mw-page .mw-section { padding-top:58px!important; padding-bottom:58px!important; }
 }
+
+/* Expertise numbers removed: two-column rows, one column on mobile. */
+#expertise .service-row{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}
+@media(max-width:600px){#expertise .service-row{grid-template-columns:minmax(0,1fr)}#expertise .service-row .service-detail{grid-column:1;grid-row:auto}}

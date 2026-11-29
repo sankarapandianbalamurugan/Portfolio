@@ -1,0 +1,225 @@
+﻿row,page,screen,element,result,files
+1,index.html,Hero,Supporting introduction,direct,index.html
+2,index.html,Selected Work,Section introduction,direct,index.html
+3,index.html,Expertise,Section introduction,direct,index.html
+4,index.html,About preview,Professional introduction,direct,index.html
+5,index.html,Contact,Headline,direct,"index.html, magicwall.html, subtrack.html, about.html, workzen.html, zlaata.html, design-system.html, work.html, fintech.html"
+6,index.html,Contact,Supporting text,direct,"index.html, magicwall.html, subtrack.html, about.html, workzen.html, zlaata.html, design-system.html, work.html, fintech.html"
+7,work.html,Header,Page heading,structured heading,work.html
+8,work.html,Intro,Overview,direct,work.html
+9,about.html,Hero,Headline,structured heading,about.html
+10,about.html,Hero,Summary,direct,about.html
+11,about.html,Experience,Heading,direct,about.html
+12,about.html,Tools,Introduction,direct,about.html
+13,about.html,Courses,Heading,direct,about.html
+14,about.html,Recognition,Headline,direct,about.html
+15,about.html,Recognition,Subheading,direct,about.html
+16,about.html,Recognition,Evidence note,direct,about.html
+17,workzen.html,Hero,Headline,structured heading,workzen.html
+18,workzen.html,Overview,Heading,direct,workzen.html
+19,workzen.html,Feedback,Heading,direct,workzen.html
+20,workzen.html,WFH,Heading,direct,workzen.html
+21,workzen.html,WFH,Supporting paragraph,structured paragraph,workzen.html
+22,workzen.html,Final screens,Heading,direct,workzen.html
+23,workzen.html,Outcomes,Heading,direct,workzen.html
+24,zlaata.html,Hero,Headline,structured heading,zlaata.html
+25,zlaata.html,Hero,Supporting headline,direct,zlaata.html
+26,zlaata.html,Challenge,Heading,direct,zlaata.html
+27,zlaata.html,Approach,Heading,direct,zlaata.html
+28,zlaata.html,Outcomes,Heading,direct,zlaata.html
+29,subtrack.html,Hero,Heading,structured heading,subtrack.html
+30,subtrack.html,Context,Heading,direct,subtrack.html
+31,subtrack.html,Problem,Heading,direct,subtrack.html
+32,subtrack.html,Approach,Heading,direct,subtrack.html
+33,subtrack.html,IA,Heading,direct,subtrack.html
+34,subtrack.html,Screens,Heading,direct,subtrack.html
+35,subtrack.html,Iterations,Heading,direct,subtrack.html
+36,subtrack.html,Architecture,Heading,direct,subtrack.html
+37,subtrack.html,Outcome,Heading,direct,subtrack.html
+38,magicwall.html,Hero,Heading,structured heading,magicwall.html
+39,magicwall.html,Problem,Heading,direct,magicwall.html
+40,magicwall.html,References,Heading,direct,magicwall.html
+41,magicwall.html,Journeys,Heading,direct,magicwall.html
+42,magicwall.html,Customer slides,Heading,direct,magicwall.html
+43,magicwall.html,Technician slides,Heading,direct,magicwall.html
+44,magicwall.html,Design choices,Heading,direct,magicwall.html
+45,design-system.html,Hero,Heading,structured heading,design-system.html
+46,design-system.html,Intent,Heading,structured heading,design-system.html
+47,design-system.html,Architecture,Heading,structured heading,design-system.html
+48,design-system.html,Components,Heading,structured heading,design-system.html
+49,design-system.html,Gallery,Heading,direct,design-system.html
+50,design-system.html,Handoff,Heading,structured heading,design-system.html
+51,fintech.html,Hero,Supporting introduction,direct,fintech.html
+52,fintech.html,Screens,Asset note,direct,fintech.html
+53,workzen.html,Feedback comparison 01: Category comments,Problem,direct,"workzen-story.js, workzen-story-data.json"
+54,workzen.html,Feedback comparison 01: Category comments,Design decision,direct,"workzen-story.js, workzen-story-data.json"
+55,workzen.html,Feedback comparison 01: Category comments,UX benefit,direct,"workzen-story.js, workzen-story-data.json"
+56,workzen.html,"Feedback comparison 02: Grades, not decimals",Problem,direct,"workzen-story.js, workzen-story-data.json"
+57,workzen.html,"Feedback comparison 02: Grades, not decimals",Design decision,direct,"workzen-story.js, workzen-story-data.json"
+58,workzen.html,"Feedback comparison 02: Grades, not decimals",UX benefit,direct,"workzen-story.js, workzen-story-data.json"
+59,workzen.html,Feedback comparison 03: Monthly to quarterly,Problem,direct,"workzen-story.js, workzen-story-data.json"
+60,workzen.html,Feedback comparison 03: Monthly to quarterly,Design decision,direct,"workzen-story.js, workzen-story-data.json"
+61,workzen.html,Feedback comparison 03: Monthly to quarterly,UX benefit,direct,"workzen-story.js, workzen-story-data.json"
+62,workzen.html,Feedback comparison 04: Edit after submission,Design decision,direct,"workzen-story.js, workzen-story-data.json"
+63,workzen.html,Feedback comparison 04: Edit after submission,UX benefit,direct,"workzen-story.js, workzen-story-data.json"
+64,workzen.html,WFH step 01: 01 A familiar WFH entry point,Problem,direct,workzen.html
+65,workzen.html,WFH step 01: 01 A familiar WFH entry point,Design decision,direct,workzen.html
+66,workzen.html,WFH step 01: 01 A familiar WFH entry point,UX benefit,direct,workzen.html
+67,workzen.html,WFH step 02: 02 Confirm before starting,Problem,direct,workzen.html
+68,workzen.html,WFH step 02: 02 Confirm before starting,Design decision,direct,workzen.html
+69,workzen.html,WFH step 02: 02 Confirm before starting,UX benefit,direct,workzen.html
+70,workzen.html,WFH step 03: 03 Show the active work mode,Problem,direct,workzen.html
+71,workzen.html,WFH step 03: 03 Show the active work mode,Design decision,direct,workzen.html
+72,workzen.html,WFH step 03: 03 Show the active work mode,UX benefit,direct,workzen.html
+73,workzen.html,WFH step 04: 04 Make break usage visible,Problem,direct,workzen.html
+74,workzen.html,WFH step 04: 04 Make break usage visible,Design decision,direct,workzen.html
+75,workzen.html,WFH step 04: 04 Make break usage visible,UX benefit,direct,workzen.html
+76,workzen.html,WFH step 05: 05 Make completion understandable,Problem,direct,workzen.html
+77,workzen.html,WFH step 05: 05 Make completion understandable,Design decision,direct,workzen.html
+78,workzen.html,WFH step 05: 05 Make completion understandable,UX benefit,direct,workzen.html
+79,workzen.html,WFH step 06: 06 Confirm recorded actions,Problem,direct,workzen.html
+80,workzen.html,WFH step 06: 06 Confirm recorded actions,Design decision,direct,workzen.html
+81,workzen.html,WFH step 06: 06 Confirm recorded actions,UX benefit,direct,workzen.html
+82,zlaata.html,Order Management 01: Order overview & tracking,Problem,direct,"aurelle-order-showcase.js, aurelle-order-showcase-data.json"
+83,zlaata.html,Order Management 01: Order overview & tracking,Design decision,direct,"aurelle-order-showcase.js, aurelle-order-showcase-data.json"
+84,zlaata.html,Order Management 01: Order overview & tracking,Expected UX benefit,direct,"aurelle-order-showcase.js, aurelle-order-showcase-data.json"
+85,zlaata.html,Order Management 02: Cancel selected item,Problem,direct,"aurelle-order-showcase.js, aurelle-order-showcase-data.json"
+86,zlaata.html,Order Management 02: Cancel selected item,Design decision,direct,"aurelle-order-showcase.js, aurelle-order-showcase-data.json"
+87,zlaata.html,Order Management 02: Cancel selected item,Expected UX benefit,direct,"aurelle-order-showcase.js, aurelle-order-showcase-data.json"
+88,zlaata.html,Order Management 03: Replacement fulfilment,Problem,direct,"aurelle-order-showcase.js, aurelle-order-showcase-data.json"
+89,zlaata.html,Order Management 03: Replacement fulfilment,Design decision,direct,"aurelle-order-showcase.js, aurelle-order-showcase-data.json"
+90,zlaata.html,Order Management 03: Replacement fulfilment,Expected UX benefit,direct,"aurelle-order-showcase.js, aurelle-order-showcase-data.json"
+91,zlaata.html,Order Management 04: Payment & refund history,Problem,direct,"aurelle-order-showcase.js, aurelle-order-showcase-data.json"
+92,zlaata.html,Order Management 04: Payment & refund history,Design decision,direct,"aurelle-order-showcase.js, aurelle-order-showcase-data.json"
+93,zlaata.html,Order Management 04: Payment & refund history,Expected UX benefit,direct,"aurelle-order-showcase.js, aurelle-order-showcase-data.json"
+94,zlaata.html,Order Management 05: Initiate a refund,Problem,direct,"aurelle-order-showcase.js, aurelle-order-showcase-data.json"
+95,zlaata.html,Order Management 05: Initiate a refund,Design decision,direct,"aurelle-order-showcase.js, aurelle-order-showcase-data.json"
+96,zlaata.html,Order Management 05: Initiate a refund,Expected UX benefit,direct,"aurelle-order-showcase.js, aurelle-order-showcase-data.json"
+97,zlaata.html,Order Management 06: Record manual COD refund,Problem,direct,"aurelle-order-showcase.js, aurelle-order-showcase-data.json"
+98,zlaata.html,Order Management 06: Record manual COD refund,Design decision,direct,"aurelle-order-showcase.js, aurelle-order-showcase-data.json"
+99,zlaata.html,Order Management 06: Record manual COD refund,Expected UX benefit,direct,"aurelle-order-showcase.js, aurelle-order-showcase-data.json"
+100,zlaata.html,Order Management 07: Order delay exception,Problem,direct,"aurelle-order-showcase.js, aurelle-order-showcase-data.json"
+101,zlaata.html,Order Management 07: Order delay exception,Design decision,direct,"aurelle-order-showcase.js, aurelle-order-showcase-data.json"
+102,zlaata.html,Order Management 07: Order delay exception,Expected UX benefit,direct,"aurelle-order-showcase.js, aurelle-order-showcase-data.json"
+103,zlaata.html,Deadstock 01: Product performance and velocity,Problem,direct,aurelle-modules-showcase.js
+104,zlaata.html,Deadstock 01: Product performance and velocity,Design decision,direct,aurelle-modules-showcase.js
+105,zlaata.html,Deadstock 01: Product performance and velocity,Expected UX benefit,direct,aurelle-modules-showcase.js
+106,zlaata.html,Deadstock 02: Dead Stock List and allocation states,Problem,direct,aurelle-modules-showcase.js
+107,zlaata.html,Deadstock 02: Dead Stock List and allocation states,Design decision,direct,aurelle-modules-showcase.js
+108,zlaata.html,Deadstock 02: Dead Stock List and allocation states,Expected UX benefit,direct,aurelle-modules-showcase.js
+109,zlaata.html,Deadstock 03: Confirm Mark as Dead Stock,Problem,direct,aurelle-modules-showcase.js
+110,zlaata.html,Deadstock 03: Confirm Mark as Dead Stock,Design decision,direct,aurelle-modules-showcase.js
+111,zlaata.html,Deadstock 03: Confirm Mark as Dead Stock,Expected UX benefit,direct,aurelle-modules-showcase.js
+112,zlaata.html,Deadstock 04: Distributor directory,Problem,direct,aurelle-modules-showcase.js
+113,zlaata.html,Deadstock 04: Distributor directory,Design decision,direct,aurelle-modules-showcase.js
+114,zlaata.html,Deadstock 04: Distributor directory,Expected UX benefit,direct,aurelle-modules-showcase.js
+115,zlaata.html,Deadstock 05: Allocation list and progress,Problem,direct,aurelle-modules-showcase.js
+116,zlaata.html,Deadstock 05: Allocation list and progress,Design decision,direct,aurelle-modules-showcase.js
+117,zlaata.html,Deadstock 05: Allocation list and progress,Expected UX benefit,direct,aurelle-modules-showcase.js
+118,zlaata.html,Deadstock 06: Allocation detail and tracking,Problem,direct,aurelle-modules-showcase.js
+119,zlaata.html,Deadstock 06: Allocation detail and tracking,Design decision,direct,aurelle-modules-showcase.js
+120,zlaata.html,Deadstock 06: Allocation detail and tracking,Expected UX benefit,direct,aurelle-modules-showcase.js
+121,zlaata.html,Deadstock 07: Add New Distributor,Problem,direct,aurelle-modules-showcase.js
+122,zlaata.html,Deadstock 07: Add New Distributor,Design decision,direct,aurelle-modules-showcase.js
+123,zlaata.html,Deadstock 07: Add New Distributor,Expected UX benefit,direct,aurelle-modules-showcase.js
+124,zlaata.html,Deadstock 08: Create allocation,Problem,direct,aurelle-modules-showcase.js
+125,zlaata.html,Deadstock 08: Create allocation,Design decision,direct,aurelle-modules-showcase.js
+126,zlaata.html,Deadstock 08: Create allocation,Expected UX benefit,direct,aurelle-modules-showcase.js
+127,zlaata.html,Affiliate 01: Affiliate list,Problem,direct,aurelle-modules-showcase.js
+128,zlaata.html,Affiliate 01: Affiliate list,Design decision,direct,aurelle-modules-showcase.js
+129,zlaata.html,Affiliate 01: Affiliate list,Expected UX benefit,direct,aurelle-modules-showcase.js
+130,zlaata.html,Affiliate 02: Affiliate detail and review,Problem,direct,aurelle-modules-showcase.js
+131,zlaata.html,Affiliate 02: Affiliate detail and review,Design decision,direct,aurelle-modules-showcase.js
+132,zlaata.html,Affiliate 02: Affiliate detail and review,Expected UX benefit,direct,aurelle-modules-showcase.js
+133,zlaata.html,Affiliate 03: Document verification,Problem,direct,aurelle-modules-showcase.js
+134,zlaata.html,Affiliate 03: Document verification,Design decision,direct,aurelle-modules-showcase.js
+135,zlaata.html,Affiliate 03: Document verification,Expected UX benefit,direct,aurelle-modules-showcase.js
+136,zlaata.html,Affiliate 04: Orders and commissions,Problem,direct,aurelle-modules-showcase.js
+137,zlaata.html,Affiliate 04: Orders and commissions,Design decision,direct,aurelle-modules-showcase.js
+138,zlaata.html,Affiliate 04: Orders and commissions,Expected UX benefit,direct,aurelle-modules-showcase.js
+139,zlaata.html,Affiliate 05: Approve affiliate confirmation,Problem,direct,aurelle-modules-showcase.js
+140,zlaata.html,Affiliate 05: Approve affiliate confirmation,Design decision,direct,aurelle-modules-showcase.js
+141,zlaata.html,Affiliate 05: Approve affiliate confirmation,Expected UX benefit,direct,aurelle-modules-showcase.js
+142,zlaata.html,Influencer 01: Influencer directory,Problem,direct,aurelle-modules-showcase.js
+143,zlaata.html,Influencer 01: Influencer directory,Design decision,direct,aurelle-modules-showcase.js
+144,zlaata.html,Influencer 01: Influencer directory,Expected UX benefit,direct,aurelle-modules-showcase.js
+145,zlaata.html,Influencer 02: Add influencer — profile,Problem,direct,aurelle-modules-showcase.js
+146,zlaata.html,Influencer 02: Add influencer — profile,Design decision,direct,aurelle-modules-showcase.js
+147,zlaata.html,Influencer 02: Add influencer — profile,Expected UX benefit,direct,aurelle-modules-showcase.js
+148,zlaata.html,Influencer 03: Collaboration type and setup,Problem,direct,aurelle-modules-showcase.js
+149,zlaata.html,Influencer 03: Collaboration type and setup,Design decision,direct,aurelle-modules-showcase.js
+150,zlaata.html,Influencer 03: Collaboration type and setup,Expected UX benefit,direct,aurelle-modules-showcase.js
+151,zlaata.html,Influencer 04: Influencer performance and ROI,Problem,direct,aurelle-modules-showcase.js
+152,zlaata.html,Influencer 04: Influencer performance and ROI,Design decision,direct,aurelle-modules-showcase.js
+153,zlaata.html,Influencer 04: Influencer performance and ROI,Expected UX benefit,direct,aurelle-modules-showcase.js
+154,subtrack.html,Screenshot 01: Upcoming Payments,Problem,direct,subtrack-showcase.js
+155,subtrack.html,Screenshot 01: Upcoming Payments,Design decision,direct,subtrack-showcase.js
+156,subtrack.html,Screenshot 02: Subscription List,Problem,direct,subtrack-showcase.js
+157,subtrack.html,Screenshot 02: Subscription List,Design decision,direct,subtrack-showcase.js
+158,subtrack.html,Screenshot 03: Add Subscription,Problem,direct,subtrack-showcase.js
+159,subtrack.html,Screenshot 03: Add Subscription,Design decision,direct,subtrack-showcase.js
+160,subtrack.html,Screenshot 04: Spending Analytics,Problem,direct,subtrack-showcase.js
+161,subtrack.html,Screenshot 04: Spending Analytics,Design decision,direct,subtrack-showcase.js
+162,magicwall.html,Customer journey 01: Sign in with less friction,Problem,direct,magicwall.js
+163,magicwall.html,Customer journey 01: Sign in with less friction,Design decision,direct,magicwall.js
+164,magicwall.html,Customer journey 01: Sign in with less friction,UX benefit,added slide benefit,magicwall.js
+165,magicwall.html,Customer journey 02: Choose the service location,Problem,direct,magicwall.js
+166,magicwall.html,Customer journey 02: Choose the service location,Design decision,direct,magicwall.js
+167,magicwall.html,Customer journey 02: Choose the service location,UX benefit,added slide benefit,magicwall.js
+168,magicwall.html,Customer journey 03: Find the right service,Problem,direct,magicwall.js
+169,magicwall.html,Customer journey 03: Find the right service,Design decision,direct,magicwall.js
+170,magicwall.html,Customer journey 03: Find the right service,UX benefit,added slide benefit,magicwall.js
+171,magicwall.html,Customer journey 04: Review a service before booking,Problem,direct,magicwall.js
+172,magicwall.html,Customer journey 04: Review a service before booking,Design decision,direct,magicwall.js
+173,magicwall.html,Customer journey 04: Review a service before booking,UX benefit,added slide benefit,magicwall.js
+174,magicwall.html,Customer journey 05: Check the booking before paying,Problem,direct,magicwall.js
+175,magicwall.html,Customer journey 05: Check the booking before paying,Design decision,direct,magicwall.js
+176,magicwall.html,Customer journey 05: Check the booking before paying,UX benefit,added slide benefit,magicwall.js
+177,magicwall.html,Customer journey 06: Close the confirmation loop,Problem,direct,magicwall.js
+178,magicwall.html,Customer journey 06: Close the confirmation loop,Design decision,direct,magicwall.js
+179,magicwall.html,Customer journey 06: Close the confirmation loop,UX benefit,added slide benefit,magicwall.js
+180,magicwall.html,Technician journey 01: Respond to an assigned request,Problem,direct,magicwall.js
+181,magicwall.html,Technician journey 01: Respond to an assigned request,Design decision,direct,magicwall.js
+182,magicwall.html,Technician journey 01: Respond to an assigned request,UX benefit,added slide benefit,magicwall.js
+183,magicwall.html,Technician journey 02: Understand the job before starting,Problem,direct,magicwall.js
+184,magicwall.html,Technician journey 02: Understand the job before starting,Design decision,direct,magicwall.js
+185,magicwall.html,Technician journey 02: Understand the job before starting,UX benefit,added slide benefit,magicwall.js
+186,magicwall.html,Technician journey 03: See work in progress,Problem,direct,magicwall.js
+187,magicwall.html,Technician journey 03: See work in progress,Design decision,direct,magicwall.js
+188,magicwall.html,Technician journey 03: See work in progress,UX benefit,added slide benefit,magicwall.js
+189,magicwall.html,Technician journey 04: Document completion,Problem,direct,magicwall.js
+190,magicwall.html,Technician journey 04: Document completion,Design decision,direct,magicwall.js
+191,magicwall.html,Technician journey 04: Document completion,UX benefit,added slide benefit,magicwall.js
+192,magicwall.html,Technician journey 05: Confirm the completed job,Problem,direct,magicwall.js
+193,magicwall.html,Technician journey 05: Confirm the completed job,Design decision,direct,magicwall.js
+194,magicwall.html,Technician journey 05: Confirm the completed job,UX benefit,added slide benefit,magicwall.js
+195,magicwall.html,Technician journey 06: Understand completed-work earnings,Problem,direct,magicwall.js
+196,magicwall.html,Technician journey 06: Understand completed-work earnings,Design decision,direct,magicwall.js
+197,magicwall.html,Technician journey 06: Understand completed-work earnings,UX benefit,added slide benefit,magicwall.js
+198,design-system.html,Figma reference 01: Color foundations & palettes,Problem,direct,design-system.html
+199,design-system.html,Figma reference 01: Color foundations & palettes,Design decision,direct,design-system.html
+200,design-system.html,Figma reference 01: Color foundations & palettes,Expected UX benefit,direct,design-system.html
+201,design-system.html,Figma reference 02: Typography hierarchy,Problem,direct,design-system.html
+202,design-system.html,Figma reference 02: Typography hierarchy,Design decision,direct,design-system.html
+203,design-system.html,Figma reference 02: Typography hierarchy,Expected UX benefit,direct,design-system.html
+204,design-system.html,Figma reference 03: Reusable button components,Problem,direct,design-system.html
+205,design-system.html,Figma reference 03: Reusable button components,Design decision,direct,design-system.html
+206,design-system.html,Figma reference 03: Reusable button components,Expected UX benefit,direct,design-system.html
+207,design-system.html,Figma reference 04: Status messaging,Problem,direct,design-system.html
+208,design-system.html,Figma reference 04: Status messaging,Design decision,direct,design-system.html
+209,design-system.html,Figma reference 04: Status messaging,Expected UX benefit,direct,design-system.html
+210,design-system.html,Figma reference 05: Radius foundations,Problem,direct,design-system.html
+211,design-system.html,Figma reference 05: Radius foundations,Design decision,direct,design-system.html
+212,design-system.html,Figma reference 05: Radius foundations,Expected UX benefit,direct,design-system.html
+213,design-system.html,Figma reference 06: Status badge patterns,Problem,direct,design-system.html
+214,design-system.html,Figma reference 06: Status badge patterns,Design decision,direct,design-system.html
+215,design-system.html,Figma reference 06: Status badge patterns,Expected UX benefit,direct,design-system.html
+216,design-system.html,Figma reference 07: Accordion component,Problem,direct,design-system.html
+217,design-system.html,Figma reference 07: Accordion component,Design decision,direct,design-system.html
+218,design-system.html,Figma reference 07: Accordion component,Expected UX benefit,direct,design-system.html
+219,about.html,Certification cards,Certificate action,certificate buttons,about.html
+220,design-system.html,Image viewer,Image action,direct,design-system.html
+221,workzen.html,Feedback comparison,Toggle label,accessible toggle copy,workzen.html
+222,magicwall.html,Journey selector,Label,direct,magicwall.html
+223,magicwall.html,Journey selector,Label,direct,magicwall.html
+224,zlaata.html,Screenshot viewer,Image action,direct,zlaata.html

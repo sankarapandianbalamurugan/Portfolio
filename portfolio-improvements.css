@@ -1,0 +1,42 @@
+/* Incremental 2026 portfolio improvements; original case-study layouts and UI screenshot markup preserved. */
+:root{--focus-ring:#3c64d7;--interaction-ease:cubic-bezier(.22,1,.36,1)}
+html{scroll-padding-top:calc(var(--header-h,86px) + 20px)}
+[id]{scroll-margin-top:calc(var(--header-h,86px) + 20px)}
+body{overflow-wrap:break-word}
+:where(a,button,input,textarea,select,[tabindex]):focus-visible{outline:3px solid var(--focus-ring);outline-offset:4px}
+button:not(:disabled),a[href]{-webkit-tap-highlight-color:rgba(0,0,0,.06)}
+/* Keep headings readable on tablet and narrow screens. */
+.hero-copy{min-width:0}
+.hero-summary{max-width:58ch;line-height:1.66;text-wrap:pretty}
+.section-head h2,.about-page-hero h1{text-wrap:balance}
+.project-list{align-items:start}
+.project-card{min-width:0}
+.project-card picture{display:block;width:100%;height:100%;min-width:0}
+.project-visual picture img{width:100%;height:100%;max-width:100%;object-fit:contain}
+.project-content{min-width:0}
+.project-content p{line-height:1.65}
+.project-visual,.tool-item,.about-tool-items>div{transition:border-color .26s ease,background-color .26s ease,box-shadow .26s ease}
+.project-card:is(:hover,:focus-visible) .project-visual{border-color:#d2d2d2}
+.project-card:is(:hover,:focus-visible) .project-view{border-color:#d6d6d6}
+/* Tasteful, accessible feedback while maintaining the existing button appearance. */
+.btn,.nav-resume,.project-view{transition:background-color .24s ease,color .24s ease,border-color .24s ease,transform .3s var(--interaction-ease),box-shadow .3s ease}
+.btn-primary:is(:hover,:focus-visible),.nav-resume:is(:hover,:focus-visible){background-color:#222!important;color:#fff!important}
+.btn-secondary:is(:hover,:focus-visible){background-color:#f3f3f3;color:#151515;border-color:#c9c9c9}
+.nav-links a[aria-current="page"]:not(.nav-resume){color:#111;font-weight:700}
+/* Increased tap targets for accessible navigation, without moving mockups or affecting annotations. */
+.menu-toggle{min-width:44px;min-height:44px;align-items:center;justify-content:center}
+.footer-socials a{min-height:40px}
+@media(max-width:760px){
+  .nav-links a{min-height:44px;display:inline-flex;align-items:center}
+  .nav-links .nav-resume{width:100%;justify-content:center}
+  .hero-summary{font-size:1.05rem;line-height:1.65}
+  .section-head h2{line-height:1.12}
+  .project-content h3{line-height:1.15}
+}
+@media(max-width:430px){.hero-copy h1{overflow-wrap:normal;hyphens:auto}.project-card{min-width:0}}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto!important}
+  :where(.reveal,.portfolio-motion-enter,.portfolio-motion-visible){opacity:1!important;transform:none!important;transition:none!important;animation:none!important}
+  :where(.project-card,.project-visual img,.btn,.nav-resume,.service-row,.menu-toggle){transition:none!important;animation:none!important}
+}
+@media(prefers-contrast:more){:where(.btn,.project-card,.project-visual){border-color:#666}:where(.tag-row span){color:#111;border-color:#888}}

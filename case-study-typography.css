@@ -1,0 +1,86 @@
+/* Case study typography refinement – scoped to project pages only.
+   Preserves screenshot imagery and all functional/accent states. */
+:root { --case-copy-strong:#171717; --case-copy-muted:#636363; --case-copy-eyebrow:#707070; }
+/* Consistent case-study hero typography, balanced on desktop and mobile. */
+.wz-case .wz-hero h1,
+.au-page .au-hero h1,
+.st-case .st-hero h1,
+.mw-page .mw-hero h1,
+.ds-page .ds-hero h1,
+.case-hero h1 {
+ color:var(--case-copy-strong);
+ font-size:clamp(2.5rem,4.05vw,4.15rem);
+ font-weight:750;
+ letter-spacing:-.052em;
+ line-height:1.11;
+ text-wrap:balance;
+ overflow-wrap:normal;
+}
+/* Keep emphasis in black, not blue or orange. */
+.wz-case .wz-hero h1 em,.st-case .st-hero h1 em,
+.mw-page .mw-hero h1 em,.ds-page .ds-hero h1 em,
+.au-page .au-hero h1 em {color:var(--case-copy-strong);font-style:normal;}
+/* Constrain especially long headings without affecting the existing screen/grid layout. */
+.wz-case .wz-hero h1 { max-width:980px; }
+.au-page .au-hero h1 { max-width:1110px; }
+.st-case .st-hero h1 { max-width:650px; font-size:clamp(2.4rem,3.6vw,3.75rem); }
+.mw-page .mw-hero h1 { max-width:1120px; }
+.ds-page .ds-hero h1 { max-width:790px; }
+/* Secondary text stays grey across the six page heroes. */
+.wz-case .wz-lead,.st-case .st-lead,.au-page .au-hero .lede,
+.mw-page .mw-intro,.ds-page .ds-intro,.ds-page .ds-text,
+.case-hero p { color:var(--case-copy-muted); }
+/* Non-interactive decorative labels and numbers are neutral. */
+.wz-case .eyebrow,.wz-case .wz-hero-number,.wz-case .wz-insights b,
+.wz-case .wz-flow b,.wz-case .wz-solution-grid article>span,
+.wz-case .wz-problem-list span,.wz-case .wz-story-kicker,
+.wz-case .wz-reason-index,.wz-case .wz-reason-symbol,
+.wz-case .wz-step-number,
+.st-case .st-kicker,.st-case .st-num,.st-case .st-three article span,
+.st-case .st-feature-list article span,.st-case .st-process b,
+.st-case .st-ia-grid b,.st-case .st-showcase-copy>span,
+.subtrack-detail-page .st-screen-caption span,
+.mw-page .mw-kicker,.mw-page .mw-eyebrow,.mw-page .mw-reason b,
+.au-page .au-process strong,.au-page .au-decision-no,
+.au-page .au-decision-grid small,.au-page .au-annotation small,
+.au-page .au-flow span,.au-page .au-number,
+#orders .au-order-problem strong,#orders .au-order-choice strong,
+#orders .au-order-be,#orders .au-order-insights article>span,
+.au-unified .au-order-problem strong,.au-unified .au-order-choice strong,
+.au-unified .au-order-be,.au-unified .au-order-insights article>span {
+ color:var(--case-copy-eyebrow);
+}
+/* Meaningful heading text in explanations is dark, supporting content grey. */
+.wz-case .wz-wfh-reasons span:not(.ux-card-number):not(.ux-wfh-anchor),
+.wz-case .ux-wfh-card .ux-card-row b,
+.wz-case .ux-card-row b,
+.wz-case .ux-card-number,
+.ux-inline-explanation b {color:var(--case-copy-muted);}
+.wz-case .ux-card-row span,.wz-case .ux-card-body,
+.wz-case .wz-wfh-reasons p {color:#4f4f4f;}
+/* Functional buttons, focus rings, selections, indicators and screenshot interiors
+   intentionally retain their existing product accent colors. */
+@media (max-width:900px){
+ .wz-case .wz-hero h1,.au-page .au-hero h1,.st-case .st-hero h1,
+ .mw-page .mw-hero h1,.ds-page .ds-hero h1,.case-hero h1 {
+   font-size:clamp(2.5rem,5.8vw,3.65rem);line-height:1.12;
+ }
+}
+@media (max-width:600px){
+ .wz-case .wz-hero h1,.au-page .au-hero h1,.st-case .st-hero h1,
+ .mw-page .mw-hero h1,.ds-page .ds-hero h1,.case-hero h1 {
+   font-size:clamp(2.08rem,8.1vw,2.8rem);line-height:1.15;letter-spacing:-.045em;
+   text-wrap:pretty;
+ }
+}
+
+/* WorkZen WFH annotations: primary labels, secondary explanatory copy.
+   Restricted to WFH cards; no changes to Employee Feedback comparisons or controls. */
+.wz-case .wz-wfh-journey .ux-wfh-card .ux-card-row b,
+.wz-case .wz-wfh-journey .wz-wfh-reasons .ux-card-row b {
+  color: #171717;
+}
+.wz-case .wz-wfh-journey .ux-wfh-card .ux-card-row > span,
+.wz-case .wz-wfh-journey .wz-wfh-reasons .ux-card-row > span {
+  color: #636363;
+}
