@@ -1,0 +1,4 @@
+WorkZen Previous/Next navigation logo removal
+
+Replace zlaata.html in the root of your GitHub Pages repository with the version in this patch.
+Only the WorkZen logo image in the Previous Project link was removed. The WorkZen name, arrow, link and hover animation remain unchanged. The WorkZen case-study hero logo stays intact. Other project logos are unchanged.
