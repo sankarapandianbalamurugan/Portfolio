@@ -1,0 +1,112 @@
+/* Expertise UI alignment: compact horizontal rows, independent image reveal. */
+#expertise, #expertise .wrap, #expertise .service-rows { overflow: visible !important; }
+#expertise .service-rows {gap:0 !important;}
+#expertise .service-row.expertise-preserved-card {
+ box-sizing:border-box; isolation:auto; position:relative; overflow:visible!important;
+ display:grid!important; grid-template-columns:minmax(0, .9fr) minmax(0, 1.45fr);
+ align-items:center; column-gap:clamp(20px,3.8vw,72px); min-height:118px!important;
+ padding:20px clamp(12px,1.8vw,24px)!important; margin:0!important;
+ background:#fff!important; border-top:1px solid #dedede; border-radius:0;
+ transition:background-color 280ms ease!important; cursor:pointer;
+}
+#expertise .service-row.expertise-preserved-card:last-child {border-bottom:1px solid #dedede;}
+#expertise .service-row.expertise-preserved-card:is(:hover,:focus-visible){z-index:20;background:#fcfcfc!important;}
+#expertise .service-row.expertise-preserved-card h3 {
+ grid-column:1!important;grid-row:1!important;margin:0!important;max-width:none;
+ font-family:'Space Grotesk',sans-serif; font-size:clamp(1.35rem,2.05vw,1.85rem)!important;
+ font-weight:700;line-height:1.12;letter-spacing:-.045em; z-index:1;
+ background:transparent!important;box-shadow:none!important;padding:0!important;
+ transition:opacity .28s ease!important;
+}
+#expertise .service-row.expertise-preserved-card .service-detail {
+ grid-column:2!important;grid-row:1!important;min-width:0;margin:0;z-index:1;
+ background:transparent!important;box-shadow:none!important;padding:0!important;
+ transition:opacity .28s ease!important;
+}
+#expertise .service-row.expertise-preserved-card .service-detail p {
+ max-width:48ch;margin:0!important;font-size:clamp(.89rem,1.1vw,.98rem);line-height:1.5;color:#666;
+}
+#expertise .service-row.expertise-preserved-card .service-detail small {display:none!important;}
+/* Complete original image only. Nothing inside the image animates. */
+@media(min-width:1100px) and (hover:hover) and (pointer:fine) {
+ #expertise .service-row.expertise-preserved-card .expertise-zoom-stage {
+  display:block!important;position:absolute!important;left:auto!important;top:50%!important;right:-2.5%!important;
+  grid-column:auto!important;grid-row:auto!important;width:clamp(270px,32vw,510px)!important;
+  max-width:none!important;height:auto!important;pointer-events:none;z-index:30!important;
+  opacity:0!important;visibility:hidden!important;
+  transform:translate3d(0,-50%,0) scale(.83)!important;
+  transform-origin:70% 50%;filter:drop-shadow(0 12px 25px rgba(0,0,0,.1));
+  transition:opacity .25s ease,transform .46s cubic-bezier(.22,1,.36,1),visibility 0s linear .46s!important;
+ }
+ #expertise .service-row.expertise-preserved-card:is(:hover,:focus-visible) .expertise-zoom-stage {
+  opacity:1!important;visibility:visible!important;
+  transform:translate3d(0,-50%,0) scale(1.06)!important;
+  transition:opacity .25s ease,transform .46s cubic-bezier(.22,1,.36,1),visibility 0s!important;
+ }
+ #expertise .service-row.expertise-preserved-card:is(:hover,:focus-visible) h3,
+ #expertise .service-row.expertise-preserved-card:is(:hover,:focus-visible) .service-detail {opacity:.6;}
+}
+#expertise .expertise-zoom-image {display:block!important;max-width:100%!important;width:100%!important;height:auto!important;object-fit:contain!important;transform:none!important;}
+@media(max-width:1099px), (hover:none), (pointer:coarse) {
+ #expertise .service-row.expertise-preserved-card .expertise-zoom-stage {display:none!important;}
+ #expertise .service-row.expertise-preserved-card h3,
+ #expertise .service-row.expertise-preserved-card .service-detail {opacity:1!important;}
+}
+@media(max-width:640px) {
+ #expertise .service-row.expertise-preserved-card {grid-template-columns:minmax(0,1fr)!important;gap:9px!important;padding:20px 12px!important;}
+ #expertise .service-row.expertise-preserved-card h3 {grid-column:1!important;grid-row:1!important;font-size:1.45rem!important;}
+ #expertise .service-row.expertise-preserved-card .service-detail {grid-column:1!important;grid-row:2!important;}
+}
+@media(prefers-reduced-motion:reduce) {
+ #expertise .service-row.expertise-preserved-card .expertise-zoom-stage,
+ #expertise .service-row.expertise-preserved-card h3,
+ #expertise .service-row.expertise-preserved-card .service-detail {transition:none!important;}
+}
+/* Project card content spacing after removal of category chips. */
+:is(#work,.portfolio-work-grid) .project-content {display:flex;flex-direction:column;align-items:flex-start;gap:8px;}
+:is(#work,.portfolio-work-grid) .project-content h3,
+:is(#work,.portfolio-work-grid) .project-content p {margin:0!important;}
+:is(#work,.portfolio-work-grid) .project-content .project-view {margin-top:3px;}
+
+/* 2026-12: expertise hover refinement only — keep copy readable and stationary. */
+@media (min-width:1100px) and (hover:hover) and (pointer:fine) {
+  #expertise .service-row.expertise-preserved-card .expertise-zoom-stage {
+    right:0!important;
+    width:clamp(220px,23vw,330px)!important;
+    transform-origin:100% 50%!important;
+    transform:translate3d(0,-50%,0) scale(.96)!important;
+    z-index:3!important;
+  }
+  #expertise .service-row.expertise-preserved-card:is(:hover,:focus-visible) .expertise-zoom-stage {
+    transform:translate3d(0,-50%,0) scale(1.02)!important;
+  }
+  #expertise .service-row.expertise-preserved-card h3,
+  #expertise .service-row.expertise-preserved-card .service-detail {
+    z-index:4!important;
+    opacity:1!important;
+  }
+  #expertise .service-row.expertise-preserved-card:is(:hover,:focus-visible) h3,
+  #expertise .service-row.expertise-preserved-card:is(:hover,:focus-visible) .service-detail {
+    opacity:1!important;
+  }
+  /* A solid backing prevents pale screenshot details from running through copy. */
+  #expertise .service-row.expertise-preserved-card:is(:hover,:focus-visible) .service-detail {
+    background:#fff!important;
+  }
+}
+
+/* 2026-12: Display the existing expertise preview above the card copy on hover.
+   Keep layout, typography, image sizing and existing zoom unchanged. */
+@media (min-width:1100px) and (hover:hover) and (pointer:fine) {
+  #expertise .service-row.expertise-preserved-card .expertise-zoom-stage {
+    z-index:40!important;
+  }
+  #expertise .service-row.expertise-preserved-card h3,
+  #expertise .service-row.expertise-preserved-card .service-detail {
+    position:relative;
+    z-index:1!important;
+  }
+  #expertise .service-row.expertise-preserved-card:is(:hover,:focus-visible) .service-detail {
+    background:transparent!important;
+  }
+}

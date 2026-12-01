@@ -1,0 +1,67 @@
+/* Portfolio finishing pass — preserves existing structure and project content. */
+:root{--portfolio-ink:#111;--portfolio-muted:#626262;--portfolio-dark:#141414}
+/* Compact, repeatable section rhythm on the homepage, and modest global reduction. */
+body:has(#expertise) > main .section{padding-block:clamp(58px,6vw,86px)}
+body:has(#expertise) > main .hero{padding-block:clamp(56px,6vw,78px)}
+#work .section-head,#expertise .section-head,#experience .section-head{margin-bottom:clamp(24px,3vw,34px)}
+:is(#work,.portfolio-work-grid) .project-list{gap:clamp(25px,3vw,38px) clamp(18px,2.4vw,28px)}
+#about .about-intro-details .about-intro-copy h2{margin-bottom:16px}
+#about .about-intro-details .about-intro-copy p{margin-bottom:12px}
+/* Editorial section labels, not numbered badges. */
+.portfolio-section-tag{display:block!important;font-family:inherit;font-size:.73rem!important;line-height:1.35;font-weight:700;letter-spacing:.115em;text-transform:uppercase;color:#636363!important;margin:0 0 14px!important;max-width:none!important}
+#contact .portfolio-section-tag{color:#bdbdbd!important}
+/* Hero CTA: stable dimensions and clear keyboard affordance. */
+.hero-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.hero-actions .btn{white-space:nowrap;min-height:48px;border-radius:8px}
+.hero-actions .btn-primary:hover{background:#222!important}
+.hero-actions .btn-secondary:hover{background:#f3f3f3!important;color:#111!important;box-shadow:none}
+/* Project imagery: only the cover moves, everything else is anchored. */
+:is(#work,.portfolio-work-grid) .project-card{transform:none!important;box-shadow:none!important;transition:none!important}
+:is(#work,.portfolio-work-grid) .project-visual{position:relative;display:block;overflow:hidden;min-height:0;isolation:isolate}
+:is(#work,.portfolio-work-grid) .project-visual picture{display:block;width:100%;height:100%;position:absolute;inset:0}
+:is(#work,.portfolio-work-grid) .project-visual picture>img{display:block;width:100%!important;height:100%!important;max-width:none!important;object-fit:cover!important;object-position:center center;transform:scale(1);transition:transform .55s cubic-bezier(.22,1,.36,1)!important}
+:is(#work,.portfolio-work-grid) .project-card:is(:hover,:focus-visible) .project-visual picture>img{transform:scale(1.055)!important}
+:is(#work,.portfolio-work-grid) .project-card .project-content,:is(#work,.portfolio-work-grid) .project-card .project-content *:not(.project-view-arrow){transform:none!important}
+:is(#work,.portfolio-work-grid) .project-view{padding:5px 0!important;border:0!important;border-radius:0;background:transparent!important;box-shadow:none!important;color:#171717!important;gap:9px;font-weight:650;display:inline-flex;align-items:center}
+:is(#work,.portfolio-work-grid) .project-view-arrow{display:inline-block;margin-left:9px;transition:transform .28s cubic-bezier(.2,.8,.2,1)}
+:is(#work,.portfolio-work-grid) .project-card:is(:hover,:focus-visible) .project-view-arrow{transform:translate(4px,-3px)}
+/* Expertise: same row proportions, smaller headings, image on top only during reveal. */
+#expertise .service-row.expertise-preserved-card{min-height:165px!important;padding-block:20px!important}
+#expertise .service-row.expertise-preserved-card h3{font-family:'Space Grotesk',sans-serif;font-size:clamp(1.75rem,3.2vw,2.8rem)!important;line-height:1.06;letter-spacing:-.055em}
+#expertise .expertise-preserved-card h3,#expertise .expertise-preserved-card .service-detail{z-index:20;transition:opacity .26s ease;}
+#expertise .service-row.expertise-preserved-card .expertise-zoom-stage{z-index:45;filter:drop-shadow(0 18px 32px rgba(0,0,0,.12))}
+#expertise .service-row.expertise-preserved-card:is(:hover,:focus-visible){z-index:50;background:#fafafa}
+#expertise .service-row.expertise-preserved-card:is(:hover,:focus-visible) h3,#expertise .service-row.expertise-preserved-card:is(:hover,:focus-visible) .service-detail{opacity:.42}
+#expertise .expertise-preserved-card:not(:hover):not(:focus-visible) h3,#expertise .expertise-preserved-card:not(:hover):not(:focus-visible) .service-detail{opacity:1}
+/* Replace blue numerals / pale fills with existing monochrome portfolio identity. */
+.about-kpi-grid .about-kpi{background:#171717!important;border-color:#171717!important;box-shadow:none}
+.about-kpi-grid .about-kpi strong{color:#fff!important}
+.about-kpi-grid .about-kpi span{color:#f9f9f9!important}
+.about-kpi-grid .about-kpi small{color:#c6c6c6!important}
+/* Resume: visible label is compact; destination and download attribute untouched. */
+.resume-download-icon{display:block;flex:none;width:17px;height:17px}
+.nav-resume .resume-download-icon{width:16px;height:16px}
+a[download][aria-label="Download resume"]{gap:9px}
+/* Cohesive dark endcap on all pages without altering the main case-study sections. */
+.contact-section,.site-footer{background:var(--portfolio-dark)!important;color:#fff!important}
+.contact-section{padding-block:clamp(72px,7vw,104px)!important}
+.contact-section h2,.contact-section h3,.contact-section h2 a,.footer-name{color:#fff!important}
+.contact-section p,.site-footer p{color:#bdbdbd!important}
+.contact-section .contact-actions .btn-primary{background:#fff!important;border-color:#fff!important;color:#111!important}
+.contact-section .contact-actions .btn-primary:hover{background:#e7e7e7!important;border-color:#e7e7e7!important;color:#111!important;transform:translateY(-1px)}
+.contact-section .contact-actions .btn-secondary{background:transparent!important;border-color:#686868!important;color:#fff!important}
+.contact-section .contact-actions .btn-secondary:hover{background:#292929!important;border-color:#9a9a9a!important;color:#fff!important}
+.site-footer{border-top:1px solid #383838!important;padding-block:29px 40px}
+.site-footer .footer-email,.site-footer .footer-socials a,.site-footer a{color:#d7d7d7!important;transition:color .25s ease,opacity .25s ease}
+.site-footer .footer-socials a:hover,.site-footer a:hover{color:#fff!important}
+.site-footer .social-brand-logo{filter:grayscale(1) brightness(0) invert(1);opacity:.86}
+.contact-section a:focus-visible,.site-footer a:focus-visible{outline:2px solid #fff;outline-offset:4px}
+@media(max-width:900px){body:has(#expertise)>main .section{padding-block:clamp(48px,7vw,66px)}:is(#work,.portfolio-work-grid) .project-list{gap:25px 20px}#expertise .service-row.expertise-preserved-card h3{font-size:clamp(1.55rem,3.9vw,2.25rem)!important}}
+@media(max-width:660px){.hero-actions{gap:10px}.hero-actions .btn{flex:1 1 auto;padding-inline:17px}.portfolio-section-tag{margin-bottom:10px!important}:is(#work,.portfolio-work-grid) .project-visual picture{position:absolute}#expertise .service-row.expertise-preserved-card h3{font-size:clamp(1.65rem,7vw,2.35rem)!important}#expertise .service-row.expertise-preserved-card:is(:hover,:focus-visible) h3,#expertise .service-row.expertise-preserved-card:is(:hover,:focus-visible) .service-detail{opacity:1}.contact-section{padding-block:65px!important}.contact-section .contact-grid{grid-template-columns:1fr;gap:22px}.contact-section .contact-actions{width:100%}}
+@media(prefers-reduced-motion:reduce){:is(#work,.portfolio-work-grid) .project-visual picture>img,#expertise .service-row.expertise-preserved-card .expertise-zoom-stage,#expertise .expertise-preserved-card h3,#expertise .expertise-preserved-card .service-detail,.project-view-arrow{transition:none!important;animation:none!important}:is(#work,.portfolio-work-grid) .project-card:is(:hover,:focus-visible) .project-visual picture>img{transform:none!important}}
+
+/* Align the dedicated Work page with Homepage image-only hover treatment. */
+.portfolio-page-intro{padding-block:clamp(62px,6vw,80px) clamp(25px,3vw,37px)!important}
+.about-page-section{padding-block:clamp(62px,6.5vw,82px)!important}
+.portfolio-work-grid .project-list{row-gap:clamp(26px,4vw,46px)!important}
+@media(max-width:660px){.about-page-section{padding-block:52px!important}}

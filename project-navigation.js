@@ -10,7 +10,7 @@
     .then(html => {
       const doc = new DOMParser().parseFromString(html, 'text/html');
       const projects = Array.from(doc.querySelectorAll('.project-list > a.project-card[href]'))
-        .map(a => ({href:new URL(a.getAttribute('href'),location.href).pathname.split('/').pop(),name:a.querySelector('h3')?.textContent.trim()}))
+        .map(a => ({href:new URL(a.getAttribute('href'),location.href).pathname.split('/').pop(),name:a.querySelector('h3')?.textContent.trim(),logo:a.dataset.projectLogo||''}))
         .filter(p => p.href && p.name && p.href.endsWith('.html'));
       const idx = projects.findIndex(p => p.href === current);
       if (idx < 0 || projects.length < 2) { if (idx >= 0 && projects.length < 2) host.remove(); return; }
@@ -35,7 +35,7 @@
         const name = document.createElement('span');
         name.className = 'portfolio-project-navigation__name';
         name.textContent = target.name;
-        text.append(label,name);
+        if(target.logo){const image=document.createElement('img');image.className='portfolio-project-navigation__logo';image.src=target.logo;image.alt=target.name+' logo';image.width=84;image.height=21;text.append(image);}text.append(label,name);
         direction === 'previous' ? a.append(arrow,text) : a.append(text,arrow);
         links.push(a);
       };
@@ -44,7 +44,7 @@
       if (!links.length) { host.remove(); return; }
       /* Skip DOM changes if the server-built navigation is already identical. */
       const old = Array.from(inner.querySelectorAll('a'));
-      if (old.length === links.length && old.every((a,i) => a.getAttribute('href') === links[i].getAttribute('href') && a.querySelector('.portfolio-project-navigation__name')?.textContent === links[i].querySelector('.portfolio-project-navigation__name')?.textContent)) return;
+      if (old.length === links.length && old.every((a,i) => a.getAttribute('href') === links[i].getAttribute('href') && a.querySelector('.portfolio-project-navigation__name')?.textContent === links[i].querySelector('.portfolio-project-navigation__name')?.textContent && !!a.querySelector('.portfolio-project-navigation__logo') === !!links[i].querySelector('.portfolio-project-navigation__logo'))) return;
       inner.replaceChildren(...links);
     })
     .catch(() => { /* Keep valid static fallback links when offline. */ });

@@ -1,0 +1,26 @@
+/* Final scoped refinements – contact and footer source: Homepage. */
+/* Work-page project identity pills: one contextual label per project, not generic “Project”. */
+.project-domain-tag{display:inline-flex;align-items:center;gap:7px;width:max-content;max-width:100%;padding:5px 11px 5px 8px;border-radius:7px;border:1px solid var(--domain-border);background:var(--domain-bg);color:var(--domain-ink);font:700 .69rem/1.35 'Space Grotesk',sans-serif;text-transform:uppercase;letter-spacing:.018em;white-space:normal;margin:12px 0 6px}
+.project-domain-icon{display:grid;place-items:center;width:15px;height:15px;flex:none}
+.project-domain-icon svg{display:block;width:14px;height:14px}
+.project-domain-tag--hrms{--domain-bg:#e9efff;--domain-ink:#274ba4;--domain-border:#cad9f8}
+.project-domain-tag--ecommerce{--domain-bg:#fff1e6;--domain-ink:#8b4817;--domain-border:#f3d8c4}
+.project-domain-tag--subscription{--domain-bg:#fff0ed;--domain-ink:#98463a;--domain-border:#f6d5ce}
+.project-domain-tag--system{--domain-bg:#f1edfc;--domain-ink:#60448f;--domain-border:#ddd3f2}
+.project-domain-tag--services{--domain-bg:#e7f4ed;--domain-ink:#256344;--domain-border:#cae6d7}
+/* Domain indicators never scale or move, and preserve image-only hover zoom. */
+.project-card .project-domain-tag{transition:none;transform:none}
+/* Keep the already-authored 3 semantic lines on desktop exactly, return natural wrap elsewhere. */
+@media(min-width:1280px){.hero-copy h1 .hero-line{display:block!important;white-space:nowrap}}
+@media(max-width:1279px){.hero-copy h1 .hero-line{display:inline!important;white-space:normal!important}.hero-copy h1 .hero-line:not(:last-child)::after{content:' '}}
+/* About hero is intentionally tagless; its original spacing remains. */
+.about-page-hero .about-page-grid>div:first-child h1{margin-top:0}
+/* Authentic SVG symbols for the two AI-assistance tools, sized like all other brand chips. */
+#tools .about-tool-group:last-child .about-tool-items .tool-brand-chip img{width:22px;height:22px;object-fit:contain;flex:none}
+#tools .ai-vibe-heading{font-family:'Space Grotesk',sans-serif;font-size:clamp(1rem,1.28vw,1.15rem);font-weight:700;line-height:1.25;letter-spacing:-.03em;color:#171717;margin:20px 0 8px}
+#tools .ai-vibe-description{font-size:.88rem;line-height:1.6;color:#616161;margin:0;max-width:48ch}
+/* Match the homepage contact/footer across pages – includes media, icons and all source links. */
+.contact-section .portfolio-icon-tag .portfolio-tag-icon svg{width:13px!important;height:13px!important;stroke:currentColor!important}
+.contact-section,.site-footer{color:#fff}
+@media(max-width:640px){.project-domain-tag{font-size:.64rem;padding:5px 9px 5px 7px}}
+@media(prefers-reduced-motion:reduce){.project-domain-tag,.project-domain-tag *{animation:none!important;transition:none!important}}

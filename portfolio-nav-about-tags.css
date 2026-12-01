@@ -1,0 +1,32 @@
+/* Scoped navigation / About / section-tag refinement. Designed to follow existing styles. */
+.nav-links .nav-home-link{display:inline-flex;align-items:center;gap:7px;white-space:nowrap}
+.nav-links .nav-home-icon{width:16px;height:16px;display:block;flex:none}
+.nav-links > a[aria-current="page"],.nav-links > a[aria-current="location"]{color:#111!important;font-weight:700}
+.nav-links > a[aria-current]:not(.nav-resume)::after{transform:scaleX(1);opacity:1}
+.nav-links > a:focus-visible{outline:2px solid currentColor;outline-offset:5px;border-radius:3px}
+.nav-resume{display:inline-flex;align-items:center;gap:8px}
+.nav-resume .resume-download-icon{width:16px;height:16px;flex:none}
+/* Every tag shares the same light pill and icon disk while varying the accent. */
+.portfolio-section-tag.portfolio-icon-tag{display:inline-flex!important;align-items:center;gap:9px;width:max-content;max-width:100%;padding:5px 15px 5px 6px!important;border-radius:999px;background:#eff3ec!important;border:1px solid #e7ebe3;font-family:'Space Grotesk',sans-serif!important;font-size:.73rem!important;font-weight:700!important;letter-spacing:.055em!important;line-height:1.3!important;text-transform:none!important;color:#202720!important;margin:0 0 17px!important;white-space:nowrap}
+.portfolio-icon-tag .portfolio-tag-icon{display:grid;place-items:center;flex:none;width:29px;height:29px;border-radius:50%;color:var(--tag-accent,#444);background:#fff;border:1px solid color-mix(in srgb,var(--tag-accent,#444) 22%,white)}
+.portfolio-icon-tag .portfolio-tag-icon svg{width:17px;height:17px;display:block}
+#contact .portfolio-icon-tag{color:#202720!important;background:#eef1e9!important}
+/* Keep Homepage About layout/photo/KPIs; switch only section background to a soft brand-related tint. */
+body:has(#about .about-intro-refined) #about{background:#f5f8f2!important;color:#171717}
+body:has(#about .about-intro-refined) #about :is(h2,h3){color:#171717}
+body:has(#about .about-intro-refined) #about .about-intro-copy p:not(.portfolio-section-tag){color:#555}
+#about .about-preview-action .about-ghost-cta{background:transparent!important;border:0!important;box-shadow:none!important;color:#171717!important;padding-inline:0!important;gap:9px;transition:color .25s ease}
+#about .about-preview-action .about-ghost-cta:hover{background:transparent!important;color:#515151!important}
+#about .about-preview-action .about-ghost-cta span{display:inline-block;transition:transform .25s ease}
+#about .about-preview-action .about-ghost-cta:hover span{transform:translate(3px,-3px)}
+/* Use the pre-redesign editorial About hero: text left, photo right, original heading hierarchy. */
+.about-page-grid.about-page-grid-refined{grid-template-columns:minmax(0,1.25fr) minmax(230px,.75fr)!important;align-items:start}
+.about-page-grid-refined > .reveal{grid-column:1!important;grid-row:1!important}
+.about-page-grid-refined .about-portrait{grid-column:2!important;grid-row:1!important;width:100%;max-width:460px;justify-self:end}
+.about-editorial-hero .about-hero-lede{max-width:64ch}
+.about-editorial-hero h1{font-family:'Space Grotesk',sans-serif}
+/* Footer label only; never alter existing contact/footer links. */
+.site-footer .footer-grid > div:first-child > p{font-family:'Space Grotesk',sans-serif;font-size:clamp(.75rem,1vw,.88rem);font-weight:600;letter-spacing:.13em;line-height:1.6;text-transform:uppercase}
+@media(max-width:900px){.nav-links{gap:clamp(9px,1.6vw,18px)}.nav-links .nav-home-link{gap:5px}}
+@media(max-width:720px){.about-page-grid.about-page-grid-refined{grid-template-columns:1fr!important}.about-page-grid-refined .about-portrait{grid-column:1!important;grid-row:1!important;justify-self:start;max-width:420px}.about-page-grid-refined > .reveal{grid-column:1!important;grid-row:2!important}.portfolio-section-tag.portfolio-icon-tag{font-size:.72rem!important}.nav-links .nav-home-icon{width:17px;height:17px}}
+@media(prefers-reduced-motion:reduce){#about .about-preview-action .about-ghost-cta span{transition:none}}
