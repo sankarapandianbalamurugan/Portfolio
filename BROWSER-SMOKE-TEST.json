@@ -1,0 +1,29 @@
+{
+  "path_errors": [],
+  "checks": {
+    "desktop_index.html": {
+      "error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:8765/index.html\nCall log:\n  - navigating to \"http://127.0.0.1:8765/index.html\", waiting until \""
+    },
+    "desktop_about.html": {
+      "error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:8765/about.html\nCall log:\n  - navigating to \"http://127.0.0.1:8765/about.html\", waiting until \""
+    },
+    "desktop_workzen.html": {
+      "error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:8765/workzen.html\nCall log:\n  - navigating to \"http://127.0.0.1:8765/workzen.html\", waiting unt"
+    },
+    "desktop_errors": [],
+    "desktop_requestfailed": [],
+    "desktop_request_count": 0,
+    "mobile_index.html": {
+      "error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:8765/index.html\nCall log:\n  - navigating to \"http://127.0.0.1:8765/index.html\", waiting until \""
+    },
+    "mobile_about.html": {
+      "error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:8765/about.html\nCall log:\n  - navigating to \"http://127.0.0.1:8765/about.html\", waiting until \""
+    },
+    "mobile_workzen.html": {
+      "error": "Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:8765/workzen.html\nCall log:\n  - navigating to \"http://127.0.0.1:8765/workzen.html\", waiting unt"
+    },
+    "mobile_errors": [],
+    "mobile_requestfailed": [],
+    "mobile_request_count": 0
+  }
+}

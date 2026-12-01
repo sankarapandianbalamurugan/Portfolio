@@ -1,0 +1,79 @@
+/* About hero responsive corrections only. Desktop >= 1101px unchanged. */
+@media (min-width: 901px) and (max-width: 1100px) {
+  .about-editorial-hero { padding-block: clamp(42px, 5vw, 64px); }
+  .about-page-grid.about-page-grid-refined {
+    grid-template-columns: minmax(0, 1.12fr) minmax(0, .88fr) !important;
+    gap: clamp(24px, 3vw, 42px);
+    align-items: center;
+  }
+  .about-page-grid-refined > .reveal { grid-column: 1 !important; grid-row: 1 !important; min-width: 0; }
+  .about-page-grid-refined .about-portrait {
+    grid-column: 2 !important; grid-row: 1 !important;
+    max-width: 100%; width: 100%; justify-self: end;
+    aspect-ratio: 4 / 4.4; max-height: 440px;
+  }
+  .about-editorial-hero .about-page-grid h1 {
+    font-size: clamp(2.7rem, 4.65vw, 4.25rem);
+    line-height: 1.06; letter-spacing: -.065em;
+    overflow-wrap: normal;
+  }
+  .about-editorial-hero .about-hero-lede { font-size: clamp(1rem, 1.55vw, 1.13rem); line-height: 1.58; }
+  .about-editorial-hero .about-hero-actions { margin-top: 24px; }
+}
+/* Narrow tablets and phones: readable copy first, portrait second; no oversized image. */
+@media (max-width: 900px) {
+  .about-editorial-hero { padding-top: clamp(28px, 5vw, 44px); padding-bottom: clamp(36px, 6vw, 56px); }
+  .about-page-grid.about-page-grid-refined {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: clamp(22px, 4vw, 32px);
+    align-items: start;
+  }
+  .about-page-grid-refined > .reveal {
+    grid-column: 1 !important; grid-row: 1 !important; min-width: 0;
+  }
+  .about-page-grid-refined .about-portrait {
+    grid-column: 1 !important; grid-row: 2 !important;
+    width: min(100%, 560px); max-width: 560px;
+    justify-self: start; margin: 0;
+    aspect-ratio: 5 / 3.6; max-height: 390px;
+    border-radius: 12px;
+  }
+  .about-page-grid-refined .about-portrait img {
+    display: block; width: 100%; height: 100%; object-fit: cover;
+    object-position: center 23%;
+  }
+  .about-editorial-hero .about-page-grid h1 {
+    font-size: clamp(2.7rem, 7vw, 4.25rem);
+    line-height: 1.07; letter-spacing: -.065em;
+    margin: 0 0 18px;
+    max-width: 15ch;
+  }
+  .about-editorial-hero .about-hero-lede {
+    font-size: clamp(1rem, 2.25vw, 1.14rem);
+    line-height: 1.62; max-width: 65ch;
+  }
+  .about-editorial-hero .about-hero-actions { margin-top: 24px; gap: 12px; }
+}
+@media (max-width: 600px) {
+  .about-editorial-hero { padding-top: 26px; padding-bottom: 38px; }
+  .about-page-grid.about-page-grid-refined { gap: 24px; }
+  .about-editorial-hero .about-page-grid h1 {
+    font-size: clamp(2.25rem, 9vw, 3.5rem);
+    line-height: 1.08; letter-spacing: -.058em; max-width: 100%;
+  }
+  .about-editorial-hero .about-hero-lede { font-size: 1rem; line-height: 1.6; }
+  .about-page-grid-refined .about-portrait {
+    width: 100%; max-width: 100%; aspect-ratio: 5 / 3.8;
+    max-height: 340px;
+  }
+  .about-editorial-hero .about-hero-actions { margin-top: 22px; display: flex; gap: 10px; flex-wrap: wrap; }
+  .about-editorial-hero .about-hero-actions .btn { max-width: 100%; white-space: nowrap; }
+  .about-editorial-hero .about-horizontal-highlights { margin-top: 30px; }
+}
+@media (max-width: 370px) {
+  .about-editorial-hero .about-page-grid h1 { font-size: clamp(2rem, 8.7vw, 2.5rem); }
+  .about-editorial-hero .about-hero-actions .btn { padding-inline: 13px; font-size: .88rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .about-editorial-hero .reveal, .about-editorial-hero .about-portrait { transition: none !important; }
+}

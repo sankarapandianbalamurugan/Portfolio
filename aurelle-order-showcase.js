@@ -9,7 +9,9 @@ const selectAnnotation=(idx)=>{annotation=idx;points.querySelectorAll('button').
 // Coordinates are mapped to the actual contained image, not the letterboxed viewport.
 const svgNS='http://www.w3.org/2000/svg';
 const connectorSvg=document.createElementNS(svgNS,'svg');connectorSvg.setAttribute('class','au-order-connectors');connectorSvg.setAttribute('aria-hidden','true');host.appendChild(connectorSvg);
-function drawConnectors(){
+let connectorFrame=0;
+function drawConnectors(){ if(connectorFrame)return; connectorFrame=requestAnimationFrame(()=>{connectorFrame=0;drawConnectorsNow();}); }
+function drawConnectorsNow(){
  const screen=q('.au-order-screen'), img=q('.au-order-screen-img');
  const buttons=[...points.querySelectorAll('.au-order-pin')];const cards=[...anns.querySelectorAll('.au-order-annotation-button')];
  const hostBox=host.getBoundingClientRect(),screenBox=screen.getBoundingClientRect(),imgBox=img.getBoundingClientRect();
@@ -42,14 +44,14 @@ if(observer){observer.observe(host);observer.observe(q('.au-order-screen'));obse
 window.addEventListener('resize',drawConnectors,{passive:true});
 const show=(idx)=>{
  slide=(idx+slides.length)%slides.length;annotation=0;const s=slides[slide];
- image.classList.add('is-switching');image.onload=()=>{image.classList.remove('is-switching');requestAnimationFrame(drawConnectors)};image.src='assets/aurelle/orders/'+s.src;image.alt='Original Aurelle Order Management dashboard screenshot: '+s.title;
+ image.classList.add('is-switching');image.onload=()=>{image.classList.remove('is-switching');drawConnectors()};image.src='assets/aurelle/orders/'+s.src;image.alt='Original Aurelle Order Management dashboard screenshot: '+s.title;
  q('.au-order-stage-count').textContent=q('.au-order-index').textContent=q('.au-order-page').textContent=`${pad(slide+1)} / ${pad(slides.length)}`;
  q('.au-order-title').textContent=s.title;q('.au-order-problem-text').textContent=s.problem;q('.au-order-choice-text').textContent=s.decision;q('.au-order-benefit-text').textContent=s.benefit;
  points.replaceChildren();anns.replaceChildren();s.hotspots.forEach(([x,y,title,rationale],i)=>{
  const b=document.createElement('button');b.type='button';b.textContent=String(i+1);b.className='au-order-pin';b.dataset.x=String(x);b.dataset.y=String(y);b.setAttribute('aria-label',`Annotation ${i+1}: ${title}`);b.addEventListener('click',()=>selectAnnotation(i));points.appendChild(b);
  const ab=document.createElement('button');ab.type='button';ab.className='au-order-annotation-button';const num=document.createElement('span');num.className='au-order-annotation-number';num.textContent=pad(i+1);const box=document.createElement('span');const strong=document.createElement('strong');strong.textContent=title;const p=document.createElement('span');p.className='au-order-annotation-description';p.textContent=rationale;box.append(strong,p);ab.append(num,box);ab.addEventListener('click',()=>selectAnnotation(i));anns.appendChild(ab);
  });
- pager.replaceChildren();slides.forEach((it,i)=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-label',`View screen ${i+1}: ${it.title}`);b.setAttribute('aria-current',String(i===slide));b.addEventListener('click',()=>show(i));pager.appendChild(b)});selectAnnotation(0);requestAnimationFrame(drawConnectors);
+ pager.replaceChildren();slides.forEach((it,i)=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-label',`View screen ${i+1}: ${it.title}`);b.setAttribute('aria-current',String(i===slide));b.addEventListener('click',()=>show(i));pager.appendChild(b)});selectAnnotation(0);drawConnectors();
 };
 q('.au-order-prev').addEventListener('click',()=>show(slide-1));q('.au-order-next').addEventListener('click',()=>show(slide+1));
 host.addEventListener('keydown',e=>{if(e.target.closest('.au-order-annotation-list,.au-order-pagination,.au-order-hotspots'))return;if(e.key==='ArrowLeft'){e.preventDefault();show(slide-1)}if(e.key==='ArrowRight'){e.preventDefault();show(slide+1)}});

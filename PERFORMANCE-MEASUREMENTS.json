@@ -1,0 +1,508 @@
+{
+  "source": "/mnt/data/about_hero_responsive_fix",
+  "source_total_bytes": 89518163,
+  "source_image_bytes": 85986720,
+  "optimized_total_bytes": 33391206,
+  "optimized_image_bytes": 29151154,
+  "converted_count": 140,
+  "removed_original_count": 140,
+  "converted_savings_bytes": 32441578,
+  "page_css": {
+    "about.html": {
+      "before": 12,
+      "after": 1,
+      "bundle": "portfolio-bundle-about.css",
+      "bytes": 85056
+    },
+    "design-system.html": {
+      "before": 14,
+      "after": 1,
+      "bundle": "portfolio-bundle-design-system.css",
+      "bytes": 84774
+    },
+    "fintech.html": {
+      "before": 11,
+      "after": 1,
+      "bundle": "portfolio-bundle-fintech.css",
+      "bytes": 67820
+    },
+    "index.html": {
+      "before": 13,
+      "after": 1,
+      "bundle": "portfolio-bundle-index.css",
+      "bytes": 92240
+    },
+    "magicwall.html": {
+      "before": 15,
+      "after": 1,
+      "bundle": "portfolio-bundle-magicwall.css",
+      "bytes": 90464
+    },
+    "subtrack.html": {
+      "before": 16,
+      "after": 1,
+      "bundle": "portfolio-bundle-subtrack.css",
+      "bytes": 103226
+    },
+    "work.html": {
+      "before": 10,
+      "after": 1,
+      "bundle": "portfolio-bundle-work.css",
+      "bytes": 72437
+    },
+    "workzen.html": {
+      "before": 15,
+      "after": 1,
+      "bundle": "portfolio-bundle-workzen.css",
+      "bytes": 98491
+    },
+    "zlaata.html": {
+      "before": 16,
+      "after": 1,
+      "bundle": "portfolio-bundle-zlaata.css",
+      "bytes": 101916
+    }
+  },
+  "responsive_image_sets": 11,
+  "converted_top": [
+    {
+      "original": "assets/profile-photo.png",
+      "optimized": "assets/profile-photo.webp",
+      "before": 2806608,
+      "after": 293652
+    },
+    {
+      "original": "assets/previews/magicwall-preview.png",
+      "optimized": "assets/previews/magicwall-preview.webp",
+      "before": 2743808,
+      "after": 266486
+    },
+    {
+      "original": "assets/previews/aurelle-preview.png",
+      "optimized": "assets/previews/aurelle-preview.webp",
+      "before": 2557733,
+      "after": 125346
+    },
+    {
+      "original": "assets/previews/workzen-preview.png",
+      "optimized": "assets/previews/workzen-preview.webp",
+      "before": 1726903,
+      "after": 116888
+    },
+    {
+      "original": "assets/previews/design-system-preview.png",
+      "optimized": "assets/previews/design-system-preview.webp",
+      "before": 1732070,
+      "after": 148720
+    },
+    {
+      "original": "assets/previews/subtrack-preview.png",
+      "optimized": "assets/previews/subtrack-preview.webp",
+      "before": 1546910,
+      "after": 54000
+    },
+    {
+      "original": "assets/performance/feedback-2026-q2.png",
+      "optimized": "assets/performance/feedback-2026-q2.webp",
+      "before": 1483379,
+      "after": 394624
+    },
+    {
+      "original": "assets/performance/feedback-2026-q1.png",
+      "optimized": "assets/performance/feedback-2026-q1.webp",
+      "before": 1180116,
+      "after": 336090
+    },
+    {
+      "original": "assets/designsystem/buttons.png",
+      "optimized": "assets/designsystem/buttons.webp",
+      "before": 1097425,
+      "after": 283582
+    },
+    {
+      "original": "assets/designsystem/typography.png",
+      "optimized": "assets/designsystem/typography.webp",
+      "before": 795610,
+      "after": 227522
+    },
+    {
+      "original": "assets/aurelle/orders/manual-cod-refund.png",
+      "optimized": "assets/aurelle/orders/manual-cod-refund.webp",
+      "before": 1346612,
+      "after": 790526
+    },
+    {
+      "original": "assets/designsystem/alerts.png",
+      "optimized": "assets/designsystem/alerts.webp",
+      "before": 1154906,
+      "after": 607062
+    },
+    {
+      "original": "assets/aurelle/orders/item-cancellation.png",
+      "optimized": "assets/aurelle/orders/item-cancellation.webp",
+      "before": 1376430,
+      "after": 840086
+    },
+    {
+      "original": "assets/aurelle/orders/order-delay.png",
+      "optimized": "assets/aurelle/orders/order-delay.webp",
+      "before": 1497368,
+      "after": 961280
+    },
+    {
+      "original": "assets/aurelle/affiliate-05.png",
+      "optimized": "assets/aurelle/affiliate-05.webp",
+      "before": 1272431,
+      "after": 738944
+    },
+    {
+      "original": "assets/aurelle/orders/initiate-refund.png",
+      "optimized": "assets/aurelle/orders/initiate-refund.webp",
+      "before": 1287653,
+      "after": 766138
+    },
+    {
+      "original": "assets/aurelle/affiliate-03.png",
+      "optimized": "assets/aurelle/affiliate-03.webp",
+      "before": 1053764,
+      "after": 585216
+    },
+    {
+      "original": "assets/aurelle/deadstock-08.png",
+      "optimized": "assets/aurelle/deadstock-08.webp",
+      "before": 488862,
+      "after": 154108
+    },
+    {
+      "original": "assets/designsystem/colors.png",
+      "optimized": "assets/designsystem/colors.webp",
+      "before": 676545,
+      "after": 370864
+    },
+    {
+      "original": "assets/expertise/ux-research-reveal.png",
+      "optimized": "assets/expertise/ux-research-reveal.webp",
+      "before": 792888,
+      "after": 501614
+    }
+  ],
+  "removed_originals": [
+    "assets/workzen-old-screen-3.png",
+    "assets/workzen-old-screen-1.png",
+    "assets/workzen-wfh-screen-8.png",
+    "assets/workzen-new-screen-3.png",
+    "assets/workzen-feedback-overview.png",
+    "assets/workzen-feedback-form-original.png",
+    "assets/workzen-old-screen-2.png",
+    "assets/workzen-wfh-screen-3.png",
+    "assets/workzen-wfh-start.png",
+    "assets/workzen-feedback-old.png",
+    "assets/mockup-subtrack.png",
+    "assets/profile-photo.png",
+    "assets/workzen-wfh-screen-7.png",
+    "assets/workzen-wfh-screen-5.png",
+    "assets/workzen-old-screen-7.png",
+    "assets/workzen-wfh-screen-4.png",
+    "assets/workzen-new-screen-4.png",
+    "assets/workzen-feedback-details-original.png",
+    "assets/workzen-wfh-screen-6.png",
+    "assets/mockup-workzen.png",
+    "assets/workzen-wfh-screen-2.png",
+    "assets/workzen-new-screen-1.png",
+    "assets/workzen-wfh-overview.png",
+    "assets/workzen-new-screen-2.png",
+    "assets/workzen-old-screen-5.png",
+    "assets/workzen-wfh-screen-9.png",
+    "assets/workzen-old-screen-4.png",
+    "assets/workzen-new-screen-5.png",
+    "assets/workzen-old-screen-6.png",
+    "assets/mockup-fintech.png",
+    "assets/mockup-zlaata.png",
+    "assets/workzen-wfh-screen-1.png",
+    "assets/previews/workzen-preview.png",
+    "assets/previews/subtrack-preview.png",
+    "assets/previews/aurelle-preview.png",
+    "assets/previews/design-system-preview.png",
+    "assets/previews/magicwall-preview.png",
+    "assets/designsystem/typography.png",
+    "assets/designsystem/alerts.png",
+    "assets/designsystem/buttons.png",
+    "assets/designsystem/radius.png",
+    "assets/designsystem/colors.png",
+    "assets/designsystem/statuses.png",
+    "assets/designsystem/accordion.png",
+    "assets/expertise/product-collaboration-reveal.png",
+    "assets/expertise/design-systems-scene-2.png",
+    "assets/expertise/design-systems-scene-4.png",
+    "assets/expertise/product-collaboration-panel-2.png",
+    "assets/expertise/ux-research-scene-1.png",
+    "assets/expertise/product-design-scene-4.png",
+    "assets/expertise/ux-research-panel-4.png",
+    "assets/expertise/product-collaboration.png",
+    "assets/expertise/product-design-panel-2.png",
+    "assets/expertise/design-systems-panel-1.png",
+    "assets/expertise/product-design-panel-3.png",
+    "assets/expertise/product-collaboration-scene-4.png",
+    "assets/expertise/ux-research-panel-2.png",
+    "assets/expertise/product-collaboration-panel-4.png",
+    "assets/expertise/ux-research-reveal.png",
+    "assets/expertise/product-design-panel-1.png",
+    "assets/expertise/design-systems-static.png",
+    "assets/expertise/design-systems-panel-2.png",
+    "assets/expertise/ux-research-panel-3.png",
+    "assets/expertise/ux-research.png",
+    "assets/expertise/design-systems.png",
+    "assets/expertise/ux-research-scene-3.png",
+    "assets/expertise/product-design-reveal.png",
+    "assets/expertise/product-collaboration-scene-3.png",
+    "assets/expertise/product-design-scene-1.png",
+    "assets/expertise/design-systems-scene-3.png",
+    "assets/expertise/product-collaboration-scene-1.png",
+    "assets/expertise/ux-research-static.png",
+    "assets/expertise/product-design-scene-3.png",
+    "assets/expertise/ux-research-scene-4.png",
+    "assets/expertise/design-systems-scene-1.png",
+    "assets/expertise/product-collaboration-panel-1.png",
+    "assets/expertise/design-systems-reveal.png",
+    "assets/expertise/ux-research-scene-2.png",
+    "assets/expertise/design-systems-panel-3.png",
+    "assets/expertise/product-collaboration-panel-3.png",
+    "assets/expertise/product-collaboration-static.png",
+    "assets/expertise/product-design-static.png",
+    "assets/expertise/design-systems-panel-4.png",
+    "assets/expertise/product-design-panel-4.png",
+    "assets/expertise/product-design.png",
+    "assets/expertise/product-collaboration-scene-2.png",
+    "assets/expertise/product-design-scene-2.png",
+    "assets/expertise/ux-research-panel-1.png",
+    "assets/certificates/ixdf-certificate-3.png",
+    "assets/certificates/Coursera HXEU2YFJ2HX7.png",
+    "assets/certificates/Coursera MDBC43M4Z4B8.png",
+    "assets/certificates/ixdf-certificate-2.png",
+    "assets/certificates/Coursera FGQBZKDVUG6W.png",
+    "assets/certificates/Everyday UX Flows by Checklist Design 65O8VHI9FHMC.png",
+    "assets/certificates/Product Analytics DO5DRH2MVKLK.png",
+    "assets/certificates/Enhancing UX Workflow with AI HXYO2MAPYKUM.png",
+    "assets/certificates/ixdf-certificate-1.png",
+    "assets/certificates/UX Writing ZXZBB3WXEYBH.png",
+    "assets/certificates/Coursera K5SG9XU9KC6A.png",
+    "assets/certificates/Coursera 8YA2PXWRM52N.png",
+    "assets/certificates/User Psychology N21JID27T5H2.png",
+    "assets/certificates/Leadership Mastery 57QSA7GFC0ZB.png",
+    "assets/certificates/Coursera DSCBTPT67AL3.png",
+    "assets/magicwall/tech-details.png",
+    "assets/magicwall/tech-intro.png",
+    "assets/magicwall/tech-earnings.png",
+    "assets/magicwall/customer-bookings.png",
+    "assets/magicwall/customer-login.png",
+    "assets/magicwall/customer-detail.png",
+    "assets/magicwall/customer-discover.png",
+    "assets/magicwall/customer-location.png",
+    "assets/magicwall/tech-photo.png",
+    "assets/magicwall/tech-done.png",
+    "assets/magicwall/tech-ongoing.png",
+    "assets/magicwall/tech-new-job.png",
+    "assets/magicwall/customer-review.png",
+    "assets/magicwall/tech-checklist.png",
+    "assets/magicwall/customer-success.png",
+    "assets/performance/feedback-2026-q2.png",
+    "assets/performance/feedback-2026-q1.png",
+    "assets/aurelle/deadstock-04.png",
+    "assets/aurelle/deadstock-07.png",
+    "assets/aurelle/influencer-03.png",
+    "assets/aurelle/affiliate-03.png",
+    "assets/aurelle/affiliate-02.png",
+    "assets/aurelle/deadstock-03.png",
+    "assets/aurelle/deadstock-06.png",
+    "assets/aurelle/deadstock-05.png",
+    "assets/aurelle/influencer-04.png",
+    "assets/aurelle/influencer-02.png",
+    "assets/aurelle/deadstock-08.png",
+    "assets/aurelle/influencer-01.png",
+    "assets/aurelle/affiliate-01.png",
+    "assets/aurelle/deadstock-01.png",
+    "assets/aurelle/affiliate-05.png",
+    "assets/aurelle/orders/order-overview.png",
+    "assets/aurelle/orders/manual-cod-refund.png",
+    "assets/aurelle/orders/initiate-refund.png",
+    "assets/aurelle/orders/order-delay.png",
+    "assets/aurelle/orders/item-cancellation.png"
+  ],
+  "before": {
+    "files": 289,
+    "site_bytes": 64053512,
+    "image_bytes": 60607258,
+    "pages": {
+      "about.html": {
+        "local_css_links": 12,
+        "scripts": 6,
+        "images": 28,
+        "eager_image_count": 3,
+        "head_css_bytes": 84666,
+        "html_bytes": 27874,
+        "eager_image_bytes": 2808740
+      },
+      "design-system.html": {
+        "local_css_links": 14,
+        "scripts": 7,
+        "images": 10,
+        "eager_image_count": 4,
+        "head_css_bytes": 84334,
+        "html_bytes": 25225,
+        "eager_image_bytes": 810856
+      },
+      "fintech.html": {
+        "local_css_links": 11,
+        "scripts": 4,
+        "images": 3,
+        "eager_image_count": 3,
+        "head_css_bytes": 67468,
+        "html_bytes": 7187,
+        "eager_image_bytes": 38495
+      },
+      "index.html": {
+        "local_css_links": 13,
+        "scripts": 6,
+        "images": 21,
+        "eager_image_count": 3,
+        "head_css_bytes": 91811,
+        "html_bytes": 20124,
+        "eager_image_bytes": 2808740
+      },
+      "magicwall.html": {
+        "local_css_links": 15,
+        "scripts": 8,
+        "images": 6,
+        "eager_image_count": 4,
+        "head_css_bytes": 89993,
+        "html_bytes": 18921,
+        "eager_image_bytes": 381391
+      },
+      "subtrack.html": {
+        "local_css_links": 16,
+        "scripts": 8,
+        "images": 6,
+        "eager_image_count": 4,
+        "head_css_bytes": 102716,
+        "html_bytes": 25592,
+        "eager_image_bytes": 93278
+      },
+      "work.html": {
+        "local_css_links": 10,
+        "scripts": 5,
+        "images": 7,
+        "eager_image_count": 2,
+        "head_css_bytes": 72126,
+        "html_bytes": 9765,
+        "eager_image_bytes": 2132
+      },
+      "workzen.html": {
+        "local_css_links": 15,
+        "scripts": 8,
+        "images": 16,
+        "eager_image_count": 6,
+        "head_css_bytes": 98011,
+        "html_bytes": 30637,
+        "eager_image_bytes": 1131929
+      },
+      "zlaata.html": {
+        "local_css_links": 16,
+        "scripts": 9,
+        "images": 10,
+        "eager_image_count": 5,
+        "head_css_bytes": 101401,
+        "html_bytes": 25655,
+        "eager_image_bytes": 1090975
+      }
+    }
+  },
+  "after": {
+    "files": 322,
+    "site_bytes": 33404838,
+    "image_bytes": 29151154,
+    "pages": {
+      "about.html": {
+        "local_css_links": 1,
+        "scripts": 6,
+        "images": 28,
+        "eager_image_count": 1,
+        "head_css_bytes": 85056,
+        "html_bytes": 27504,
+        "eager_image_bytes": 293652
+      },
+      "design-system.html": {
+        "local_css_links": 1,
+        "scripts": 7,
+        "images": 10,
+        "eager_image_count": 0,
+        "head_css_bytes": 84774,
+        "html_bytes": 24648,
+        "eager_image_bytes": 0
+      },
+      "fintech.html": {
+        "local_css_links": 1,
+        "scripts": 4,
+        "images": 3,
+        "eager_image_count": 0,
+        "head_css_bytes": 67820,
+        "html_bytes": 6662,
+        "eager_image_bytes": 0
+      },
+      "index.html": {
+        "local_css_links": 1,
+        "scripts": 6,
+        "images": 21,
+        "eager_image_count": 1,
+        "head_css_bytes": 92240,
+        "html_bytes": 21636,
+        "eager_image_bytes": 293652
+      },
+      "magicwall.html": {
+        "local_css_links": 1,
+        "scripts": 8,
+        "images": 6,
+        "eager_image_count": 0,
+        "head_css_bytes": 90464,
+        "html_bytes": 18274,
+        "eager_image_bytes": 0
+      },
+      "subtrack.html": {
+        "local_css_links": 1,
+        "scripts": 8,
+        "images": 6,
+        "eager_image_count": 0,
+        "head_css_bytes": 103226,
+        "html_bytes": 24872,
+        "eager_image_bytes": 0
+      },
+      "work.html": {
+        "local_css_links": 1,
+        "scripts": 5,
+        "images": 7,
+        "eager_image_count": 0,
+        "head_css_bytes": 72437,
+        "html_bytes": 10282,
+        "eager_image_bytes": 0
+      },
+      "workzen.html": {
+        "local_css_links": 1,
+        "scripts": 8,
+        "images": 16,
+        "eager_image_count": 0,
+        "head_css_bytes": 98491,
+        "html_bytes": 30037,
+        "eager_image_bytes": 0
+      },
+      "zlaata.html": {
+        "local_css_links": 1,
+        "scripts": 9,
+        "images": 10,
+        "eager_image_count": 0,
+        "head_css_bytes": 101916,
+        "html_bytes": 24940,
+        "eager_image_bytes": 0
+      }
+    }
+  },
+  "validation_errors": []
+}
