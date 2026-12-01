@@ -35,7 +35,7 @@
         const name = document.createElement('span');
         name.className = 'portfolio-project-navigation__name';
         name.textContent = target.name;
-        if(target.logo){const image=document.createElement('img');image.className='portfolio-project-navigation__logo';image.src=target.logo;image.alt=target.name+' logo';image.width=84;image.height=21;text.append(image);}text.append(label,name);
+        if(target.logo && target.href !== 'workzen.html'){const image=document.createElement('img');image.className='portfolio-project-navigation__logo';image.src=target.logo;image.alt=target.name+' logo';image.width=84;image.height=21;text.append(image);}text.append(label,name);
         direction === 'previous' ? a.append(arrow,text) : a.append(text,arrow);
         links.push(a);
       };

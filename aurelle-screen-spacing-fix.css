@@ -1,0 +1,52 @@
+/* Aurelle-only screenshot sizing correction. Screenshot files, annotation data and UI are unchanged. */
+/* Replace hard-coded viewport heights with native image aspect ratio, on every module. */
+.au-page :is(#orders .au-order-screen, .au-unified .au-order-screen) {
+  height: auto !important;
+  min-height: 0;
+  display: block;
+  aspect-ratio: auto;
+  line-height: 0;
+  overflow: hidden;
+}
+.au-page :is(#orders .au-order-screen-img, .au-unified .au-order-screen-img) {
+  display: block;
+  width: 100%;
+  height: auto !important;
+  max-width: 100%;
+  max-height: none !important;
+  object-fit: contain;
+  object-position: center;
+}
+/* Narrow screenshot-only gutters; retain original stage labels, buttons and annotations. */
+.au-page :is(#orders .au-order-stage, .au-unified .au-order-stage) {
+  padding: clamp(10px, 1.45vw, 19px);
+  gap: 12px;
+  justify-content: flex-start;
+}
+.au-page :is(#orders .au-order-frame, .au-unified.au-order-frame) {
+  grid-template-columns: minmax(0, 1.2fr) minmax(300px, .8fr);
+}
+/* Main cover image: no artificial height cap, no forced crop. */
+.au-page .au-hero-image {padding: 7px;}
+.au-page .au-hero-image img {display:block;width:100%;height:auto;max-height:none;object-fit:contain;}
+/* Animated walkthrough: remove large fixed-height placeholder while retaining the crossfade. */
+.au-page .prototype-walkthrough__stage {min-height:0;padding:clamp(12px,2.4vw,30px);}
+.au-page .prototype-walkthrough__visual {
+  height:auto;
+  min-height:0;
+  aspect-ratio: 1.32 / 1;
+}
+.au-page .prototype-walkthrough__image {object-fit:contain;}
+/* Keep the original section hierarchy while reducing only excessive image-adjacent gaps. */
+.au-page .au-section {padding-top:clamp(54px,5.5vw,82px);}
+@media (max-width: 960px) {
+  .au-page :is(#orders .au-order-frame, .au-unified.au-order-frame) {grid-template-columns:minmax(0,1fr);}
+  .au-page :is(#orders .au-order-stage, .au-unified .au-order-stage) {padding:clamp(9px,2vw,16px);}
+  .au-page .prototype-walkthrough__visual {aspect-ratio:1.32 / 1;}
+}
+@media (max-width: 600px) {
+  .au-page :is(#orders .au-order-stage, .au-unified .au-order-stage) {padding:9px;gap:10px;}
+  .au-page .au-hero-image {padding:5px;}
+  .au-page .prototype-walkthrough__stage {padding:10px;}
+  .au-page .au-section {padding-top:52px;}
+}
